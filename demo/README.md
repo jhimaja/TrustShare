@@ -1,3 +1,5 @@
-# TrustShare Demo
+## TrustShare Demo Video
 
-This folder contains the demonstration video of TrustShare.
+Watch the TrustShare project demonstration:
+
+[▶ Watch TrustShare Demo](https://youtu.be/PxV1j3ruCw0)
