@@ -19,6 +19,7 @@ class Settings(BaseSettings):
     MONGO_HOST: str = "localhost"
     MONGO_PORT: int = 27017
     MONGO_DB_NAME: str = "trustshare_logs"
+    MONGO_URL: str = ""
 
     # Redis
     REDIS_PASSWORD: str
@@ -96,6 +97,9 @@ class Settings(BaseSettings):
 
     @property
     def mongo_url(self) -> str:
+        if self.MONGO_URL:
+            return self.MONGO_URL
+
         return (
             f"mongodb://{self.MONGO_INITDB_ROOT_USERNAME}:{self.MONGO_INITDB_ROOT_PASSWORD}"
             f"@{self.MONGO_HOST}:{self.MONGO_PORT}/?authSource=admin"
